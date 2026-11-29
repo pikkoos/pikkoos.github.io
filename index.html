@@ -1,0 +1,361 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Pikko OS: you ask, it does</title>
+<meta name="description" content="Pikko OS is a free, open-source desktop built on Linux. You say what you need and the computer does it. It asks before anything risky and can undo every change.">
+<meta name="theme-color" content="#0B1E2B">
+<link rel="icon" href="assets/brand/pikko-app-icon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/brand/icon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="assets/brand/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Pikko OS: you ask, it does">
+<meta property="og:description" content="A free, open-source desktop built on Linux. Say what you need; it asks first and can undo anything.">
+<meta property="og:url" content="https://pikkoos.github.io/">
+<meta property="og:image" content="https://pikkoos.github.io/assets/brand/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="assets/fonts/sora-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/inter-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/site.css">
+<script src="assets/site.js" defer></script>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <mask id="pk-counter"><rect width="100" height="100" fill="#fff"/><circle cx="56" cy="40" r="14" fill="#000"/></mask>
+    <symbol id="pk-mark" viewBox="0 0 100 100">
+      <g mask="url(#pk-counter)"><polygon points="24,40 41,40 41,76 24,95" fill="#FF8A66"/><circle cx="56" cy="40" r="32" fill="#FF8A66"/></g>
+      <path d="M56 30.5l2.5 7 7 2.5-7 2.5-2.5 7-2.5-7-7-2.5 7-2.5z" fill="#FFE2BE"/>
+    </symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+    <symbol id="i-wifi" viewBox="0 0 24 24"><path d="M2 8.5a15 15 0 0 1 20 0M5 12a10 10 0 0 1 14 0M8.5 15.5a5 5 0 0 1 7 0"/><circle cx="12" cy="19" r="1"/></symbol>
+    <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 7h10M18 7h2M4 17h4M12 17h8"/><circle cx="16" cy="7" r="2"/><circle cx="10" cy="17" r="2"/></symbol>
+    <symbol id="i-folder" viewBox="0 0 24 24"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18"/></symbol>
+    <symbol id="i-bin" viewBox="0 0 24 24"><path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13"/></symbol>
+    <symbol id="i-home" viewBox="0 0 24 24"><path d="M3 11l9-7 9 7v9H3z"/><path d="M10 20v-5h4v5"/></symbol>
+    <symbol id="i-down" viewBox="0 0 24 24"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></symbol>
+    <symbol id="i-slides" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="12" rx="2"/><path d="M12 17v3M8 20h8"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M5 20V11M12 20V5M19 20v-6"/></symbol>
+    <symbol id="i-image" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 16l5-5 4 4 3-3 6 6"/><circle cx="16" cy="9" r="1.5"/></symbol>
+    <symbol id="i-mic" viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="12" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></symbol>
+    <symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 3l2.2 6.8L21 12l-6.8 2.2L12 21l-2.2-6.8L3 12l6.8-2.2z"/></symbol>
+  </defs>
+</svg>
+
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav">
+  <a class="lockup" href="./" aria-label="Pikko home"><svg class="lockup-mark" aria-hidden="true"><use href="#pk-mark"/></svg><span class="lockup-word">pikko</span></a>
+  <nav aria-label="Main">
+    <a href="#trust">How it stays safe</a>
+    <a href="#roadmap">Roadmap</a>
+    <a href="#install">Install</a>
+    <a href="https://github.com/pikkoos/pikko-os">GitHub</a>
+  </nav>
+</header>
+
+<main id="main">
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="hero-copy">
+      <h1 id="hero-title">You ask.<br>It does.</h1>
+      <div class="hero-side">
+        <p class="lede">Pikko OS is a free, open-source desktop built on Linux. Instead of hunting through settings and installers, you say what you need and the computer does it. It asks before anything risky, and it can undo every change.</p>
+        <div class="actions">
+          <a class="button primary" href="#install">Install the preview</a>
+          <a class="button" href="https://github.com/pikkoos/pikko-os">Follow along on GitHub</a>
+        </div>
+      </div>
+    </div>
+
+    <figure class="desk-figure">
+      <p class="try" id="try-hint">Try it. Type in the dock at the bottom, click the suggestions, open the icons, drag the windows.</p>
+      <div class="desk-wrap" id="desk-wrap">
+        <div class="desk" id="desk" role="region" aria-label="Interactive preview of the Pikko desktop" aria-describedby="try-hint" data-wp="dawn">
+
+          <div class="wall" aria-hidden="true">
+            <div class="wall-sun"></div>
+            <svg viewBox="0 0 1440 900" preserveAspectRatio="none">
+              <path class="h1" d="M0 610 C 240 540 430 590 640 570 C 840 550 1000 500 1200 545 C 1320 570 1390 585 1440 575 L1440 900 L0 900 Z"/>
+              <path class="h2" d="M0 700 C 210 660 390 690 580 675 C 770 660 930 625 1130 665 C 1270 690 1370 705 1440 695 L1440 900 L0 900 Z"/>
+              <path class="h3" d="M0 790 C 260 760 520 780 770 770 C 1010 760 1230 752 1440 780 L1440 900 L0 900 Z"/>
+            </svg>
+          </div>
+
+          <!-- Menu bar -->
+          <div class="menubar glass">
+            <span class="mb-left"><svg class="mb-mark" aria-hidden="true"><use href="#pk-mark"/></svg><span id="front-title">Bakery slides</span></span>
+            <span class="mb-clock" id="clock">Sun 29 Nov 10:42</span>
+            <span class="mb-right">
+              <span class="mb-ai"><span class="dot" aria-hidden="true"></span><span id="ai-where">AI on device</span></span>
+              <svg class="mb-icon" aria-label="Wi-Fi connected" role="img"><use href="#i-wifi"/></svg>
+              <span>82%</span>
+              <button type="button" class="mb-btn" id="cc-toggle" aria-expanded="false" aria-controls="cc" aria-label="Control centre"><svg aria-hidden="true"><use href="#i-sliders"/></svg></button>
+            </span>
+          </div>
+
+          <!-- Notification -->
+          <div class="notice glass" id="notice">
+            <span class="notice-time">Tonight, 1:00 AM</span>
+            <span class="notice-title">3 updates install while you sleep</span>
+            <span class="notice-text">Nothing restarts while you're working.</span>
+          </div>
+
+          <!-- Desktop icons -->
+          <div class="icons" role="group" aria-label="Desktop">
+            <button type="button" class="dicon" data-open="files" data-folder="Home"><span class="dtile" style="background:#3559A8"><svg aria-hidden="true"><use href="#i-home"/></svg></span>Home</button>
+            <button type="button" class="dicon" data-open="files" data-folder="Downloads"><span class="dtile" style="background:#2F6F86"><svg aria-hidden="true"><use href="#i-down"/></svg></span>Downloads</button>
+            <button type="button" class="dicon" data-open="slides"><span class="dtile" style="background:#E9714F"><svg aria-hidden="true"><use href="#i-slides"/></svg></span>Bakery slides</button>
+            <button type="button" class="dicon" data-open="tracker"><span class="dtile" style="background:#C9705A"><svg aria-hidden="true"><use href="#i-chart"/></svg></span>Expenses</button>
+            <button type="button" class="dicon" id="wp-next"><span class="dtile ghost"><svg aria-hidden="true"><use href="#i-image"/></svg></span><span>Wallpaper: <span id="wp-name">Dawn</span></span></button>
+            <button type="button" class="dicon bin-icon" data-open="bin"><span class="dtile ghost"><svg aria-hidden="true"><use href="#i-bin"/></svg></span><span id="bin-label">Bin (3)</span></button>
+          </div>
+
+          <!-- Windows -->
+          <section class="win glass" id="win-slides" data-win="slides" aria-label="Bakery slides" style="left:70px;top:70px;width:580px;height:318px">
+            <header class="tbar"><span class="tbar-title">Bakery slides<span class="tag made">made by AI</span></span><button type="button" class="wbtn" data-close="slides" aria-label="Close Bakery slides"><svg aria-hidden="true"><use href="#i-close"/></svg></button></header>
+            <div class="win-body slides-body">
+              <div class="thumbs" role="tablist" aria-label="Slides">
+                <button type="button" role="tab" class="thumb t1" data-slide="0" aria-selected="true" aria-label="Slide 1"></button>
+                <button type="button" role="tab" class="thumb t2" data-slide="1" aria-selected="false" aria-label="Slide 2" tabindex="-1"></button>
+                <button type="button" role="tab" class="thumb t3" data-slide="2" aria-selected="false" aria-label="Slide 3" tabindex="-1"></button>
+              </div>
+              <div class="slide-main" id="slide-main" data-slide="0">
+                <div class="slide s0"><b>Rise &amp; Crumb Bakery</b><span>Fresh every morning since 2019</span></div>
+                <div class="slide s1"><b>What we bake</b><span>Sourdough loaves<br>Cardamom buns<br>Custom cakes to order</span></div>
+                <div class="slide s2"><b>Come and see us</b><span>Open 7 am to 7 pm, every day<br>Orders on WhatsApp</span></div>
+              </div>
+            </div>
+          </section>
+
+          <section class="win glass" id="win-web" data-win="web" aria-label="Weather" style="left:600px;top:132px;width:440px;height:310px">
+            <header class="tbar"><span class="tbar-title"><svg class="tbar-icon" aria-hidden="true"><use href="#i-globe"/></svg>Web: weather.example</span><button type="button" class="wbtn" data-close="web" aria-label="Close weather"><svg aria-hidden="true"><use href="#i-close"/></svg></button></header>
+            <div class="win-body paper weather">
+              <span class="paper-muted">Coimbatore, today</span>
+              <span class="temp">27°</span>
+              <span>Clear morning. Rain likely from 4 pm.</span>
+              <div class="hours"><span>12 pm<br>30°</span><span>2 pm<br>31°</span><span>4 pm<br>26°</span><span>6 pm<br>24°</span><span>8 pm<br>23°</span></div>
+            </div>
+          </section>
+
+          <section class="win glass" id="win-tracker" data-win="tracker" aria-label="November expenses" style="left:330px;top:84px;width:480px;height:448px" hidden>
+            <header class="tbar"><span class="tbar-title">November expenses<span class="tag made">made by AI</span></span><button type="button" class="wbtn" data-close="tracker" aria-label="Close expenses"><svg aria-hidden="true"><use href="#i-close"/></svg></button></header>
+            <div class="win-body tracker">
+              <div class="spent"><span class="muted">Spent of ₹35,000 limit</span><span class="spent-total" id="spent">₹31,940</span></div>
+              <div class="bar" aria-hidden="true"><span id="spent-bar" style="width:91%"></span></div>
+              <ul class="rows" id="rows">
+                <li><span>Rent</span><span>₹15,000</span></li>
+                <li><span>Groceries</span><span>₹6,200</span></li>
+                <li><span>School fees</span><span>₹5,000</span></li>
+                <li><span>Fuel and auto</span><span>₹2,590</span></li>
+                <li><span>Bills</span><span>₹3,150</span></li>
+              </ul>
+              <form class="add" id="add-row">
+                <label class="sr" for="add-name">What</label><input id="add-name" type="text" placeholder="Add: what" autocomplete="off" required maxlength="28">
+                <label class="sr" for="add-amt">Amount in rupees</label><input id="add-amt" type="number" inputmode="numeric" placeholder="₹" min="1" max="999999" required>
+                <button type="submit" class="btn">Add</button>
+              </form>
+              <span class="muted small">Example figures. Add a row and the total updates.</span>
+            </div>
+          </section>
+
+          <section class="win glass" id="win-files" data-win="files" aria-label="Files" style="left:250px;top:120px;width:500px;height:270px" hidden>
+            <header class="tbar"><span class="tbar-title">Files: <span id="folder-name">Home</span></span><button type="button" class="wbtn" data-close="files" aria-label="Close files"><svg aria-hidden="true"><use href="#i-close"/></svg></button></header>
+            <div class="win-body files">
+              <ul class="rows" id="folder-rows"></ul>
+              <span class="muted small">Ask “find the school receipt from November” instead of opening folders.</span>
+            </div>
+          </section>
+
+          <section class="win glass" id="win-bin" data-win="bin" aria-label="Bin" style="left:370px;top:140px;width:470px;height:360px" hidden>
+            <header class="tbar"><span class="tbar-title">Bin<span class="tag plain">kept 30 days</span></span><button type="button" class="wbtn" data-close="bin" aria-label="Close bin"><svg aria-hidden="true"><use href="#i-close"/></svg></button></header>
+            <div class="win-body bin">
+              <ul class="rows" id="bin-rows"></ul>
+              <p class="muted empty-note" id="bin-empty" hidden>The bin is empty.</p>
+              <div class="bin-foot" id="bin-foot">
+                <div class="confirm" id="bin-confirm" hidden>
+                  <span>Delete <span id="bin-count">3</span> items forever? Snapshots don't cover the bin, so this can't be undone.</span>
+                  <span class="btns"><button type="button" class="btn go" id="bin-delete">Delete forever</button><button type="button" class="btn" id="bin-keep">Keep them</button></span>
+                </div>
+                <div class="bin-ask" id="bin-ask"><span class="muted small">Items here are deleted for good after 30 days.</span><button type="button" class="btn" id="bin-start">Empty bin</button></div>
+              </div>
+            </div>
+          </section>
+
+          <!-- What Pikko says back -->
+          <div class="ai glass" id="ai" hidden>
+            <div class="ai-head">
+              <span class="where" id="ai-tag">On this device</span>
+              <span class="asked" id="ai-asked"></span>
+              <button type="button" class="wbtn" id="ai-close" aria-label="Close"><svg aria-hidden="true"><use href="#i-close"/></svg></button>
+            </div>
+            <div class="ai-body" id="ai-body" aria-live="polite"></div>
+          </div>
+
+          <!-- Control centre -->
+          <div class="cc glass" id="cc" hidden>
+            <div class="tiles">
+              <button type="button" class="tile" data-tile="wifi" aria-pressed="true"><b>Wi-Fi</b><span data-on="Home-5G" data-off="Off">Home-5G</span></button>
+              <button type="button" class="tile" data-tile="bt" aria-pressed="true"><b>Bluetooth</b><span data-on="Earbuds connected" data-off="Off">Earbuds connected</span></button>
+              <button type="button" class="tile" data-tile="focus" aria-pressed="false"><b>Focus</b><span data-on="Notifications held" data-off="Off">Off</span></button>
+              <button type="button" class="tile" data-tile="night" aria-pressed="false"><b>Night light</b><span data-on="Warmer screen" data-off="Off">Off</span></button>
+            </div>
+            <div class="cc-box">
+              <label for="cc-bright">Brightness</label><input id="cc-bright" type="range" min="20" max="100" value="100">
+              <label for="cc-vol">Sound</label><input id="cc-vol" type="range" min="0" max="100" value="40">
+            </div>
+            <div class="cc-box">
+              <span class="cc-h">Where the AI may run</span>
+              <div class="seg" role="group" aria-label="Where the AI may run">
+                <button type="button" data-where="local" aria-pressed="false">This device only</button>
+                <button type="button" data-where="hybrid" aria-pressed="true">Device + cloud</button>
+              </div>
+              <span class="muted small" id="where-note">System jobs stay on this device. Slides, documents and new tools are made in the cloud.</span>
+            </div>
+            <div class="cc-box rules-mini">
+              <span class="cc-h">What the AI does without asking</span>
+              <span><span>Volume, brightness, Wi-Fi</span><span class="sky">Just does it</span></span>
+              <span><span>Deleting or installing</span><span class="coral">Asks first</span></span>
+              <span><span>Passwords and payments</span><span>Only you</span></span>
+            </div>
+          </div>
+
+          <!-- Dock -->
+          <div class="dock-area">
+            <div class="chips" role="group" aria-label="Suggestions">
+              <button type="button" class="chip" data-ask="My Wi-Fi keeps dropping">My Wi-Fi keeps dropping</button>
+              <button type="button" class="chip" data-ask="Free up space, my laptop is full">Free up space</button>
+              <button type="button" class="chip" data-ask="Make 3 slides about my bakery">Make 3 slides about my bakery</button>
+              <button type="button" class="chip" data-ask="Track my monthly expenses">Track my expenses</button>
+            </div>
+            <div class="dock glass">
+              <form class="ask" id="ask-form" autocomplete="off">
+                <span class="ask-mark" aria-hidden="true"><svg><use href="#i-spark"/></svg></span>
+                <label class="sr" for="ask">Ask the computer</label>
+                <input id="ask" type="text" placeholder="Ask your computer anything" maxlength="120" enterkeyhint="send">
+                <button type="button" class="wbtn mic" id="mic" aria-label="Speak instead"><svg aria-hidden="true"><use href="#i-mic"/></svg></button>
+              </form>
+              <span class="dock-sep" aria-hidden="true"></span>
+              <button type="button" class="dockbtn" data-open="files" data-folder="Home" aria-label="Files"><svg aria-hidden="true"><use href="#i-folder"/></svg></button>
+              <button type="button" class="dockbtn" data-open="web" aria-label="Web"><svg aria-hidden="true"><use href="#i-globe"/></svg></button>
+              <button type="button" class="dockbtn" data-open="bin" aria-label="Bin"><svg aria-hidden="true"><use href="#i-bin"/></svg></button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <figcaption>A working mock-up of the Pikko desktop, which is still being built. It runs in your browser and changes nothing on your computer. Today's release handles brightness, volume and freeing up space through the <code>pikko</code> command.</figcaption>
+    </figure>
+  </section>
+
+  <section class="band" id="trust" aria-labelledby="trust-title">
+    <div class="band-head">
+      <h2 id="trust-title">It asks before it acts.</h2>
+      <p>An assistant that can change your computer has to earn your trust. These are the rules Pikko is built on.</p>
+    </div>
+    <dl class="rules">
+      <div><dt>Ask first, undo anything</dt><dd>Risky actions wait for your OK, and every system change is snapshotted before it happens.</dd></div>
+      <div><dt>You keep the keys</dt><dd>The AI never types passwords, approves payments or sends messages on its own.</dd></div>
+      <div><dt>Private by default</dt><dd>System control runs on a local model that works offline. Cloud AI is visible, opt-in and can be switched off.</dd></div>
+      <div><dt>Free for everyday use</dt><dd>No ads, and no selling your data. Pikko is open source under Apache-2.0.</dd></div>
+      <div><dt>Still a real computer</dt><dd>The goal is an operating system, not a chat window: windows, a dock, a Bin, a lock screen, and your usual apps when you want them.</dd></div>
+    </dl>
+  </section>
+
+  <section class="band" id="roadmap" aria-labelledby="roadmap-title">
+    <div class="band-head">
+      <h2 id="roadmap-title">Where it's going.</h2>
+      <p>Pikko grows in four steps, from an assistant on top of Ubuntu to an operating system of its own.</p>
+    </div>
+    <ol class="phases">
+      <li class="now">
+        <p class="phase-when">Now</p>
+        <h3>The AI core</h3>
+        <p>System control with ask-first approvals and snapshots, a local model, and a desktop with the ask bar in the dock. The core and the <code>pikko</code> command are out; the desktop is being built.</p>
+      </li>
+      <li>
+        <p class="phase-when">Next</p>
+        <h3>Make, don't install</h3>
+        <p>Documents, slides, spreadsheets and small apps made when you ask, with export to Word, Excel, PowerPoint and PDF.</p>
+      </li>
+      <li>
+        <p class="phase-when">Then</p>
+        <h3>The full desktop</h3>
+        <p>Built-in apps, a control centre, an overview of your windows, the Bin and a lock screen.</p>
+      </li>
+      <li>
+        <p class="phase-when">Later</p>
+        <h3>Its own OS</h3>
+        <p>A Pikko installer on a USB stick, and an assistant that moves you over from Windows with your files.</p>
+      </li>
+    </ol>
+  </section>
+
+  <section class="band" id="install" aria-labelledby="install-title">
+    <div class="band-head">
+      <h2 id="install-title">Try the early preview.</h2>
+      <p>For now you'll need to be comfortable pasting commands into a terminal. Pikko installs beside what you already have: your files, apps and settings stay as they are, and it keeps itself up to date.</p>
+    </div>
+
+    <div class="install">
+      <div class="tabs" role="tablist" aria-label="Your computer">
+        <button type="button" role="tab" id="tab-ubuntu" aria-controls="pane-ubuntu" aria-selected="true">Ubuntu 26.04</button>
+        <button type="button" role="tab" id="tab-mac" aria-controls="pane-mac" aria-selected="false" tabindex="-1">Mac</button>
+        <button type="button" role="tab" id="tab-windows" aria-controls="pane-windows" aria-selected="false" tabindex="-1">Windows</button>
+      </div>
+
+      <div class="pane" role="tabpanel" id="pane-ubuntu" aria-labelledby="tab-ubuntu">
+        <p>Add the Pikko package source, then install:</p>
+        <div class="code"><pre><code>sudo install -d -m 0755 /etc/apt/keyrings
+curl -fsSL https://pikkoos.github.io/pikko-os/pikko-archive-keyring.gpg | sudo tee /etc/apt/keyrings/pikko.gpg &gt;/dev/null
+printf 'Types: deb\nURIs: https://pikkoos.github.io/pikko-os\nSuites: stable\nComponents: main\nSigned-By: /etc/apt/keyrings/pikko.gpg\n' | sudo tee /etc/apt/sources.list.d/pikko.sources
+sudo apt update &amp;&amp; sudo apt install pikko</code></pre><button type="button" class="copy">Copy</button></div>
+        <p>Log out and back in (or run <code>systemctl --user start pikko-agentd</code>), then try:</p>
+        <div class="code"><pre><code>pikko ask "brightness up"
+pikko ask "free up space"
+pikko undo</code></pre><button type="button" class="copy">Copy</button></div>
+        <p class="note">“Free up space” shows exactly what it would move and waits until you run <code>pikko approve</code> with the request's ID. To remove Pikko, run <code>sudo apt purge pikko</code>. It never touches your files or settings.</p>
+      </div>
+
+      <div class="pane" role="tabpanel" id="pane-mac" aria-labelledby="tab-mac" hidden>
+        <p>On a Mac, Pikko runs as an assistant beside macOS rather than replacing it. It uses your own OpenRouter key, kept in the Keychain.</p>
+        <div class="code"><pre><code>brew install pikkoos/tap/pikko
+brew services start pikko
+pikko ask "turn the volume down"</code></pre><button type="button" class="copy">Copy</button></div>
+        <p class="note"><code>brew services start pikko</code> starts it now and at every login. To let Pikko change screen brightness too, run <code>brew install brightness</code>.</p>
+      </div>
+
+      <div class="pane" role="tabpanel" id="pane-windows" aria-labelledby="tab-windows" hidden>
+        <p>Pikko doesn't run on Windows yet. A USB installer and an assistant that moves your files over from Windows are planned for the last step of the roadmap.</p>
+        <p>To hear when a release lands, open the repository on GitHub, choose <b>Watch</b>, then <b>Custom</b>, and tick <b>Releases</b>.</p>
+        <p><a class="button" href="https://github.com/pikkoos/pikko-os">Open Pikko on GitHub</a></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="help" aria-labelledby="help-title">
+    <div class="band-head">
+      <h2 id="help-title">Help build it.</h2>
+      <p>Pikko is built in the open. We'd especially love help from people who know Wayland, Ubuntu packaging, local language models, accessibility and installers.</p>
+    </div>
+    <ul class="links">
+      <li><a href="https://github.com/pikkoos/pikko-os/blob/main/CONTRIBUTING.md">Read the contributing guide</a></li>
+      <li><a href="https://github.com/pikkoos/pikko-os">Browse the code</a></li>
+      <li><a href="https://github.com/pikkoos/pikko-os/issues">Report a bug or suggest an idea</a></li>
+      <li><a href="https://github.com/pikkoos/pikko-os/blob/main/SECURITY.md">Report a security problem privately</a></li>
+    </ul>
+  </section>
+</main>
+
+<footer class="foot">
+  <svg class="foot-hills" viewBox="0 0 1440 300" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M0 110 C 240 40 430 90 640 70 C 840 50 1000 0 1200 45 C 1320 70 1390 85 1440 75 L1440 300 L0 300 Z" fill="#244451"/>
+    <path d="M0 200 C 260 170 520 190 770 180 C 1010 170 1230 162 1440 190 L1440 300 L0 300 Z" fill="#132C37"/>
+  </svg>
+  <div class="foot-inner">
+    <a class="lockup small" href="./" aria-label="Pikko home"><svg class="lockup-mark" aria-hidden="true"><use href="#pk-mark"/></svg><span class="lockup-word">pikko</span></a>
+    <p>Free and open source under the <a href="https://github.com/pikkoos/pikko-os/blob/main/LICENSE">Apache-2.0 licence</a>.</p>
+  </div>
+</footer>
+</body>
+</html>
