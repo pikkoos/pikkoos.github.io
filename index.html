@@ -245,21 +245,21 @@
           </div>
         </div>
       </div>
-      <figcaption>A working mock-up of the Pikko desktop, which is still being built. It runs in your browser and changes nothing on your computer. Today's release handles brightness, volume and freeing up space through the <code>pikko</code> command.</figcaption>
+      <figcaption>A working mock-up of the Pikko desktop, which is still being built. It runs in your browser and changes nothing on your computer. Today's release is the AI core behind it, the <code>pikko</code> command: it asks before anything risky and can undo.</figcaption>
     </figure>
   </section>
 
   <section class="band stack" id="today" aria-labelledby="today-title">
     <div class="band-head">
       <h2 id="today-title">What works today.</h2>
-      <p>The desktop above is a mock-up of where Pikko is going. This is the real <code>pikko</code> command as it ships now: 28 seconds, no sound.</p>
+      <p>The desktop above is a mock-up of where Pikko is going. What ships now is the part that keeps you in charge: the real <code>pikko</code> command shows exactly what it will change, waits for your OK, and can put it all back. 23 seconds, no sound.</p>
     </div>
     <figure class="demo">
       <video controls muted playsinline preload="none" poster="assets/video/pikko-demo-poster.jpg" width="1280" height="720">
         <source src="assets/video/pikko-demo.mp4" type="video/mp4">
         <a href="assets/video/pikko-demo.mp4">Download the demo video (MP4)</a>
       </video>
-      <figcaption>Real output from pikko 0.3.0, recorded in its built-in test mode, which uses a pretend home folder. Brightness and volume change straight away; freeing up space waits for <code>pikko approve</code>; <code>pikko undo</code> puts it back.</figcaption>
+      <figcaption>Real output from pikko 0.3.0, recorded in its built-in test mode, which uses a pretend home folder. “Free up space” waits for <code>pikko approve</code>, and <code>pikko undo</code> puts everything back.</figcaption>
     </figure>
   </section>
 
@@ -384,7 +384,7 @@
       <li>
         <h3>Mac</h3>
         <p class="status today">Available today, as an assistant</p>
-        <p>Runs beside macOS rather than replacing it: volume, brightness, and “free up space” with approval and undo.</p>
+        <p>Runs beside macOS rather than replacing it, with the same ask-first approvals and undo.</p>
         <a class="platform-link" href="#install" data-install="tab-mac">Install on Mac</a>
       </li>
       <li>
@@ -420,17 +420,15 @@ curl -fsSL https://pikkoos.github.io/pikko-os/pikko-archive-keyring.gpg | sudo t
 printf 'Types: deb\nURIs: https://pikkoos.github.io/pikko-os\nSuites: stable\nComponents: main\nSigned-By: /etc/apt/keyrings/pikko.gpg\n' | sudo tee /etc/apt/sources.list.d/pikko.sources
 sudo apt update &amp;&amp; sudo apt install pikko</code></pre><button type="button" class="copy">Copy</button></div>
         <p>Log out and back in (or run <code>systemctl --user start pikko-agentd</code>), then try:</p>
-        <div class="code"><pre><code>pikko ask "brightness up"
-pikko ask "free up space"
-pikko undo</code></pre><button type="button" class="copy">Copy</button></div>
-        <p class="note">“Free up space” shows exactly what it would move and waits until you run <code>pikko approve</code> with the request's ID. To remove Pikko, run <code>sudo apt purge pikko</code>. It never touches your files or settings.</p>
+        <div class="code"><pre><code>pikko ask "free up space"</code></pre><button type="button" class="copy">Copy</button></div>
+        <p class="note">“Free up space” shows exactly what it would move and waits until you run <code>pikko approve</code> with the request's ID. After that, <code>pikko undo</code> puts everything back. To remove Pikko, run <code>sudo apt purge pikko</code>. It never touches your files or settings.</p>
       </div>
 
       <div class="pane" role="tabpanel" id="pane-mac" aria-labelledby="tab-mac" hidden>
         <p>On a Mac, Pikko runs as an assistant beside macOS rather than replacing it. It uses your own OpenRouter key, kept in the Keychain.</p>
         <div class="code"><pre><code>brew install pikkoos/tap/pikko
 brew services start pikko
-pikko ask "turn the volume down"</code></pre><button type="button" class="copy">Copy</button></div>
+pikko ask "free up space"</code></pre><button type="button" class="copy">Copy</button></div>
         <p class="note"><code>brew services start pikko</code> starts it now and at every login. To let Pikko change screen brightness too, run <code>brew install brightness</code>.</p>
       </div>
 
