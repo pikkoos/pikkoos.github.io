@@ -50,6 +50,7 @@
   <a class="lockup" href="./" aria-label="Pikko home"><svg class="lockup-mark" aria-hidden="true"><use href="#pk-mark"/></svg><span class="lockup-word">pikko</span></a>
   <nav aria-label="Main">
     <a href="#trust">How it stays safe</a>
+    <a href="#windows">Compared with Windows</a>
     <a href="#roadmap">Roadmap</a>
     <a href="#install">Install</a>
     <a href="https://github.com/pikkoos/pikko-os">GitHub</a>
@@ -262,10 +263,73 @@
     </dl>
   </section>
 
+  <section class="band stack" id="windows" aria-labelledby="windows-title">
+    <div class="band-head">
+      <h2 id="windows-title">Pikko OS and Windows, side by side.</h2>
+      <p>The same everyday jobs, done both ways. Pikko is an early preview, so every row says whether it works today or is still coming.</p>
+    </div>
+    <table class="compare">
+      <caption class="sr">How everyday jobs are done on Windows and on Pikko OS</caption>
+      <thead><tr><th scope="col">The job</th><th scope="col">On Windows</th><th scope="col">On Pikko OS</th></tr></thead>
+      <tbody>
+        <tr>
+          <th scope="row">Change a setting</th>
+          <td class="cmp-win" data-label="On Windows">Find it in Settings or the older Control Panel, or search for it by name.</td>
+          <td class="cmp-pk" data-label="On Pikko OS">Say it: “turn the volume down” or “brightness up”.<span class="status today">Works today</span></td>
+        </tr>
+        <tr>
+          <th scope="row">Run out of space</th>
+          <td class="cmp-win" data-label="On Windows">Storage Sense and Disk Cleanup suggest what to remove, and you choose.</td>
+          <td class="cmp-pk" data-label="On Pikko OS">It shows exactly what it would move, waits for your OK, and can put it all back.<span class="status today">Works today</span></td>
+        </tr>
+        <tr>
+          <th scope="row">Undo a change</th>
+          <td class="cmp-win" data-label="On Windows">Go back to a restore point, if System Restore is turned on. Points are made at set moments, such as before updates.</td>
+          <td class="cmp-pk" data-label="On Pikko OS">A snapshot is taken before every change it makes. Say “undo that” to go back.<span class="status today">Works today</span></td>
+        </tr>
+        <tr>
+          <th scope="row">Fix a problem, like Wi-Fi dropping</th>
+          <td class="cmp-win" data-label="On Windows">Run a troubleshooter, or search for the error and follow the steps.</td>
+          <td class="cmp-pk" data-label="On Pikko OS">It looks for the cause, explains it in plain words, and fixes it after you say OK.<span class="status building">Being built</span></td>
+        </tr>
+        <tr>
+          <th scope="row">Make slides, a document or a spreadsheet</th>
+          <td class="cmp-win" data-label="On Windows">The full Office apps need a Microsoft 365 subscription or a one-off purchase. Simpler versions are free in the browser.</td>
+          <td class="cmp-pk" data-label="On Pikko OS">Ask, and it's made for you. Export to Word, Excel, PowerPoint or PDF.<span class="status planned">Planned</span></td>
+        </tr>
+        <tr>
+          <th scope="row">Get a small tool, like an expense tracker</th>
+          <td class="cmp-win" data-label="On Windows">Find an app in the Microsoft Store or online, install it and learn it.</td>
+          <td class="cmp-pk" data-label="On Pikko OS">Describe what you need, and a small working app is made for you.<span class="status planned">Planned</span></td>
+        </tr>
+        <tr>
+          <th scope="row">Price</th>
+          <td class="cmp-win" data-label="On Windows">A paid licence, usually included in the price of the computer.</td>
+          <td class="cmp-pk" data-label="On Pikko OS">Free and open source.<span class="status today">Works today</span></td>
+        </tr>
+        <tr>
+          <th scope="row">Ads and your data</th>
+          <td class="cmp-win" data-label="On Windows">Start and other places can show suggested apps and offers. Basic diagnostic data goes to Microsoft and can't be switched off on Home or Pro.</td>
+          <td class="cmp-pk" data-label="On Pikko OS">No ads, and no selling your data. The AI that runs your computer works on the computer itself; cloud AI is opt-in, with your own key.<span class="status today">Works today</span></td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="still">
+      <h3>Where Windows is still the better choice</h3>
+      <ul>
+        <li>You need a program that only runs on Windows. Pikko can't run <code>.exe</code> files. Web apps and Flatpak apps cover a lot, but not everything.</li>
+        <li>You play games that need Windows or its anti-cheat software.</li>
+        <li>You rely on a printer, scanner or other device whose maker only supports Windows.</li>
+        <li>You want something finished today. Pikko is an early preview, and the full desktop isn't out yet.</li>
+      </ul>
+    </div>
+  </section>
+
   <section class="band" id="roadmap" aria-labelledby="roadmap-title">
     <div class="band-head">
       <h2 id="roadmap-title">Where it's going.</h2>
-      <p>Pikko grows in four steps, from an assistant on top of Ubuntu to an operating system of its own.</p>
+      <p>Pikko grows in four steps. It starts as an assistant on top of Ubuntu, and ends as its own operating system that you install from a USB stick.</p>
     </div>
     <ol class="phases">
       <li class="now">
@@ -283,10 +347,10 @@
         <h3>The full desktop</h3>
         <p>Built-in apps, a control centre, an overview of your windows, the Bin and a lock screen.</p>
       </li>
-      <li>
-        <p class="phase-when">Later</p>
-        <h3>Its own OS</h3>
-        <p>A Pikko installer on a USB stick, and an assistant that moves you over from Windows with your files.</p>
+      <li class="destination">
+        <p class="phase-when">On the way</p>
+        <h3>Pikko OS, a complete operating system of its own</h3>
+        <p>Not an app on top of something else: its own installer on a USB stick, so you can try it before you install, and a move-over assistant that brings your files across from Windows. The installer and move-over screens are already designed.</p>
       </li>
     </ol>
   </section>
