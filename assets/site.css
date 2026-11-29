@@ -338,6 +338,14 @@ h2{font-family:var(--f-display);font-weight:700;letter-spacing:-.04em;line-heigh
 .copy:hover{background:rgba(255,255,255,.1)}
 .note{font-size:.92rem}
 
+.waitlist{display:flex;flex-direction:column;gap:10px;max-width:40rem}
+.waitlist label{font-weight:600}
+.wl-row{display:flex;gap:10px;flex-wrap:wrap}
+.wl-row input[type=email]{flex:1 1 240px;min-height:48px;padding:0 16px;border-radius:12px;border:1px solid rgba(255,255,255,.16);background:rgba(10,20,30,.62);color:var(--mist);font:inherit}
+.wl-row input[type=email]::placeholder{color:#94A6B4}
+.wl-row .button{border:0;cursor:pointer}
+.wl-fine{font-size:.88rem;color:var(--mist-2)}
+
 .links{list-style:none;padding:0}
 .links li{border-top:1px solid var(--line)}
 .links li:last-child{border-bottom:1px solid var(--line)}
