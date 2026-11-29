@@ -270,6 +270,9 @@ figcaption{margin-top:14px;font-size:.88rem;color:var(--mist-2);max-width:68ch}
 h2{font-family:var(--f-display);font-weight:700;letter-spacing:-.04em;line-height:1.02;font-size:clamp(2.2rem,4.4vw,3.4rem)}
 .band-head p{margin-top:18px;color:var(--mist-2);max-width:30em}
 
+.demo video{display:block;width:100%;height:auto;border-radius:clamp(10px,1.4vw,18px);background:#0E2A3B;box-shadow:0 0 0 1px rgba(255,255,255,.08),0 40px 100px -40px rgba(0,0,0,.8)}
+.demo figcaption{margin-top:14px}
+
 .rules{display:flex;flex-direction:column}
 .rules div{padding:22px 0;border-top:1px solid var(--line)}
 .rules div:last-child{border-bottom:1px solid var(--line)}
