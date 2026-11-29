@@ -386,6 +386,10 @@
   const ua = navigator.userAgent;
   const guess = /Macintosh|Mac OS X/.test(ua) && !/iPhone|iPad/.test(ua) ? 'tab-mac' : /Windows/.test(ua) ? 'tab-windows' : null;
   if (guess) select(document.getElementById(guess));
+  // "Install on Mac" and friends in Where Pikko runs open the matching tab.
+  $$('[data-install]').forEach((a) => {
+    a.addEventListener('click', () => select(document.getElementById(a.dataset.install)));
+  });
 
   /* ---------- Copy buttons ---------- */
   $$('.copy').forEach((btn) => {
