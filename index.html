@@ -19,6 +19,8 @@
 <link rel="preload" href="assets/fonts/inter-var.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/site.css">
 <script src="assets/site.js" defer></script>
+<!-- Page-view counts: GoatCounter, no cookies, no personal data. https://www.goatcounter.com/help/gdpr -->
+<script data-goatcounter="https://pikkoos.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
@@ -434,10 +436,26 @@ pikko ask "free up space"</code></pre><button type="button" class="copy">Copy</b
 
       <div class="pane" role="tabpanel" id="pane-windows" aria-labelledby="tab-windows" hidden>
         <p>Pikko doesn't run on Windows yet. A USB installer and an assistant that moves your files over from Windows are planned for the last step of the roadmap.</p>
-        <p>To hear when a release lands, open the repository on GitHub, choose <b>Watch</b>, then <b>Custom</b>, and tick <b>Releases</b>.</p>
+        <p>To hear when it does, <a href="#waitlist">leave your email</a>. Or, on GitHub, choose <b>Watch</b>, then <b>Custom</b>, and tick <b>Releases</b>.</p>
         <p><a class="button" href="https://github.com/pikkoos/pikko-os">Open Pikko on GitHub</a></p>
       </div>
     </div>
+  </section>
+
+  <section class="band" id="waitlist" aria-labelledby="waitlist-title">
+    <div class="band-head">
+      <h2 id="waitlist-title">Not a terminal person?</h2>
+      <p>Leave your email and we'll write when Pikko installs from a USB stick, with no commands to type. That's the only email you'll get.</p>
+    </div>
+    <form class="waitlist" action="https://buttondown.com/api/emails/embed-subscribe/pikkoos" method="post">
+      <label for="wl-email">Your email</label>
+      <div class="wl-row">
+        <input id="wl-email" type="email" name="email" autocomplete="email" required placeholder="you@example.com">
+        <input type="hidden" name="tag" value="usb-installer">
+        <button type="submit" class="button primary">Tell me when it's ready</button>
+      </div>
+      <p class="wl-fine">Sign-ups are handled by Buttondown, and you can unsubscribe from any email. We never share or sell your address.</p>
+    </form>
   </section>
 
   <section class="band" id="help" aria-labelledby="help-title">

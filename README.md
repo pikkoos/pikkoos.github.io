@@ -16,6 +16,13 @@ The desktop in the hero runs only in the visitor's browser. Requests typed into 
 
 The apt repository stays at `https://pikkoos.github.io/pikko-os/`, published by the pikko-os release workflow. This site never touches it.
 
+## Waitlist and page counts
+
+- **Waitlist:** the form posts to Buttondown, newsletter `pikkoos`, with the tag `usb-installer`. Buttondown shows its own confirmation page.
+- **Page counts:** GoatCounter at `pikkoos.goatcounter.com`. It sets no cookies and stores no personal data.
+
+Both accounts belong to the founder. If either name changes, update it in `index.html`.
+
 ## Preview locally
 
 ```sh
